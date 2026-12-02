@@ -22,6 +22,6 @@ void ATempActor::BeginPlay()
 void ATempActor::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
-
+//
 }
 
