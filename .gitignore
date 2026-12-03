@@ -31,3 +31,6 @@ Plugins/*/Intermediate/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# ===== Herramientas locales del editor =====
+Scripts/
